@@ -5,6 +5,13 @@ ESP32 chips use MicroPython and not CircuitPython.
 
 It is possible to build your own MicroPython image using the WSL installation and from the Windows powershell starting wsl and following the steps here; [MicroPython ESP32](https://github.com/micropython/micropython/tree/master/ports/esp32)
 
+
+
+> '- sudo apt update
+> '- sudo apt upgrade
+> '- sudo apt install python3.10-venv
+
+
 The above will produce a generic firmware.bin file without camera support. To add camera support build the camera module from C-sources; [ESP32-camera-steps](https://lemariva.com/blog/2022/01/micropython-upgraded-support-cameras-m5camera-esp32-cam-etc)
 
 ## ESP32 Camera
