@@ -14,7 +14,9 @@ It is possible to build your own MicroPython image using the WSL installation an
 > '- sudo apt install python3.10-venv'
 
 
-The above will produce a generic firmware.bin file without camera support. To add camera support build the camera module from C-sources; [ESP32-camera-steps](https://lemariva.com/blog/2020/06/micropython-support-cameras-m5camera-esp32-cam-etc)
+The above will produce a generic firmware.bin file without camera support. To add camera support build the camera module from C-sources; 
+- [ESP32-camera-steps Method 1](https://lemariva.com/blog/2020/06/micropython-support-cameras-m5camera-esp32-cam-etc)
+- [ESP32-camera-steps Method 2](https://lemariva.com/blog/2022/01/micropython-upgraded-support-cameras-m5camera-esp32-cam-etc)
 
 ## ESP32 Camera
 For the ESP32 Camera module use the [image download .bin](https://micropython.org/download/ESP32_GENERIC/). The boot.py and main.py can be customised to startup any functionality.
