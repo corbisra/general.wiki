@@ -1,4 +1,20 @@
+# Introduction
+All self built DIY projects involving any and all software/Hardware projects are available here
+
 # Raspberry PI
+
+## Raspberry Pico
+The Raspberry Pico is extremely versatile for minimalistic projects
+
+- [Raspberry Clock]() 
+
+- [Raspberry Geo-cache game]()
+
+## Raspberry pi - Zero
+The Zero is a great step up into Linux based embedded systems. HDMI support is extremely versatile on the small device and can be leveraged for display projects (see magic mirror below)
+
+- [magic mirror]()
+- [Robot]()
 
 # ESP32 
 ESP32 chips use MicroPython and not CircuitPython.
