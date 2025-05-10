@@ -7,7 +7,8 @@ Its not the answer to everything but helps to understand from an abstract perspe
 It helps people working together in a team have a common structure to writing software. Modern languages like Python/Javascript etc are good at allowing teams to produce alot in the modern world but with hindsight the software can be better organised. Allowing seamless handover for companies with high staff turnover.
 
 ## Principles
-High level view to the guiding principles **abstract**, **abstract**, **abstract**
+High level view to the guiding principles; **abstract**, **abstract**, **abstract**
+One of the advantages of Abstract thinking allows software to be better decoupled. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
 #####  Class Design
 Abstract
 #####  Package Design
