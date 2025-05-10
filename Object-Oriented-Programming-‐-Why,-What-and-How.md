@@ -19,7 +19,7 @@ Abstract
 ### Class Design
 A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun so, **Verbs**. A class is then managing **state** of that **Noun** and the methods allow the control of the **Behavior** so, also changing the **state**.
 
-This concept above can be extended to think that a class has **state** that is **private** and that state is managed via the actions/methods on that class. This way a class **encapsulates** behavior.
+This concept above can be extended to think that a class has **state** that is **private** and that state is managed via the actions/methods on that class. This way a class **encapsulates** both **state** & **behavior**.
 
  Example Mathematical model of a Derivative: Swap or InterestRateSwap. The methods getCashFlows or getFixedLegs or get floatingLegs. The methods can actually hook into another Class that does the actual calculation more on that later
 
