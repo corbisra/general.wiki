@@ -1,13 +1,22 @@
 # Object Oriented Programming 
+## Scope
+A very quick guide to Object Oriented Programming with practical examples as to why it is still applicable in the modern fast paced environment 
 ## What
 Its not the answer to everything but helps to understand from an abstract perspective the reasoning behind many programming languages; C#, C++, Java, Python
 ## Why
 It helps people working together in a team have a common structure to writing software. Modern languages like Python/Javascript etc are good at allowing teams to produce alot in the modern world but with hindsight the software can be better organised. Allowing seamless handover for companies with high staff turnover.
 
 ## Principles
+High level view to the guiding principles **abstract**, **abstract**, **abstract**
 #####  Class Design
+Abstract
 #####  Package Design
 #####  Package Cohesion
 
+## Practicality 
+### Class Design
+A class name is typically a Noun/Nomen. The methods on the class are typically the actions for that Noun so, verbs.
+ Example Mathematical model of a Derivative: Swap or InterestRateSwap. The methods getCashFlows or getFixedLegs or get floatingLegs. The methods can actually hook into another Class that does the actual calculation more on that later
 
+Now...
 
