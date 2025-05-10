@@ -11,7 +11,11 @@ The high level guiding principles are simply; **abstract**, **abstract**, **abst
 
 One of the advantages of abstract thinking allows software to be better decoupled. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
 #####  Class Design
-Abstract
+* Open/Close Principle
+* Liskov Substition Principle
+* Dependancy Inversion
+* Interface Segregation
+
 #####  Package Design
 #####  Package Cohesion
 
