@@ -37,7 +37,7 @@ A class name is typically a **Noun**. The methods on the class are typically the
 This concept above can be extended to think that a class has **state** that is **private** and that state is managed via the actions/methods on that class. This way a class **encapsulates** both **state** & **behavior**.
 #### Examples 
 ##### Finance
-Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. The methods **getCashFlows** or **getFixedLegs** or **get floatingLegs**. The methods can actually hook into another class that does the actual calculation, fixed & floating legs are actually generic to many instruments. So, even without classes using the **Open/Closed** Principle with **Python Closure** that can be achieved. More on that later.
+Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. The methods **getCashFlows** or **getFixedLegs** or **get floatingLegs**. The methods can actually hook into another class that does the actual calculation, fixed & floating legs are actually generic to many instruments. So, even without classes using the **Open/Closed** principle with **Python Closure** that can be achieved. More on that later.
 
 ##### Unity Game Engine
 A class inheriting from the **UnityEngine** interface/API inherits from **MonoBehaviour** and implements a character class **Zombie**. The **Zombie** class can have methods or behaviour **Walk**, **Kill** and private **state** boolean variable **isAlive**
