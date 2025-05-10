@@ -17,7 +17,14 @@ One of the advantages of abstract thinking allows software to be better decouple
 * Interface Segregation
 
 #####  Package Design
+Reuse Release Equivalency Principle
+Common Closure Principle
+Common Reuse Principle
+
 #####  Package Cohesion
+Acyclic Dependancies Principle
+Stable Dependancies Principle
+Stable Abstractions Principle
 
 ## Practicality 
 ### Class Design
