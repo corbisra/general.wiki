@@ -42,5 +42,9 @@ Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. 
 ##### Unity Game Engine
 A class inheriting from the **UnityEngine** interface/API inherits from **MonoBehaviour** and implements a character class **Zombie**. The **Zombie** class can have methods or behaviour **Walk**, **Kill** and private **state** boolean variable **isAlive**
 
-Now...
+`
+Class GeometricBrownianMotion()
+{
+}
+`
 
