@@ -25,7 +25,7 @@ This concept above can be extended to think that a class has **state** that is *
 Mathematical model of a Derivative: Swap or InterestRateSwap. The methods getCashFlows or getFixedLegs or get floatingLegs. The methods can actually hook into another Class that does the actual calculation more on that later
 
 ##### Unity Game Engine
-A class inheriting from the UnityEngine interface/API inherits from **MonoBehaviour** and implements a character called **Zombie**. The **Zombie** class can have methods **Walk**, **Kill** and private **state** boolean variable **isAlive**
+A class inheriting from the UnityEngine interface/API inherits from **MonoBehaviour** and implements a character class **Zombie**. The **Zombie** class can have methods or behaviour **Walk**, **Kill** and private **state** boolean variable **isAlive**
 
 Now...
 
