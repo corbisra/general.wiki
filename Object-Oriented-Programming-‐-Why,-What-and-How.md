@@ -45,6 +45,7 @@ A class inheriting from the **UnityEngine** interface/API inherits from **MonoBe
 `
 Class GeometricBrownianMotion()
 {
+
 }
 `
 
