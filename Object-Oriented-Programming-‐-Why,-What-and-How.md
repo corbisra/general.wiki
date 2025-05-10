@@ -11,10 +11,10 @@ The high level guiding principles are simply; **abstract**, **abstract**, **abst
 
 One of the advantages of abstract thinking allows software to be better decoupled. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
 #####  Class Design
-* Open/Close Principle
-* Liskov Substition Principle
-* Dependancy Inversion
-* Interface Segregation
+* Open/Close Principle - open for extension closed for modification. In other words instead of constantly changing the code to cater for different behaviour or specific states. **Inherit **from that class and **extend **it
+* Liskov Substition Principle - a subclass should be substitutable for its parent. So, when extending do not introduce behaviour or state that contradicts the parent class
+* Dependency Inversion - Use interfaces or abstract classes as intermediary between modules/libraries
+* Interface Segregation - Split interfaces into more specific ones rather than one interface catering for everything
 
 #####  Package Design
 * Reuse Release Equivalency Principle
