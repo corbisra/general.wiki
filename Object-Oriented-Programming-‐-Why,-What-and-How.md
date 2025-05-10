@@ -17,7 +17,7 @@ Abstract
 
 ## Practicality 
 ### Class Design
-A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun so, **Verbs**. A class is then managing **state** of that **Noun** and the methods allow the control of the **Behavior**.
+A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun so, **Verbs**. A class is then managing **state** of that **Noun** and the methods allow the control of the **Behavior** so, also changing the state.
 
  Example Mathematical model of a Derivative: Swap or InterestRateSwap. The methods getCashFlows or getFixedLegs or get floatingLegs. The methods can actually hook into another Class that does the actual calculation more on that later
 
