@@ -45,7 +45,7 @@ Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. 
 Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie** (Noun). The **Zombie** class can has the actions (Verbs) **Walk**, **Kill** and private **state** boolean variable **isAlive**, (Behavior).
 
 #### Option Pricing - Closed and Monte-Carlo using Python
-`
+```
 
   def simulateGBMPricePath(volatility=0.3, growth_rate=0.05, deltat=0.5, numSimulations=10000, seedStart=1):
      def GBMSimulation(price):
@@ -93,5 +93,5 @@ Implementing a class using the **UnityEngine** interface/API, inherits from **Mo
   # Extract option price from sample 
   europeanSimulationPricer(strike, growth_rate=0.05, deltat=0.5)
 
-`
+```
 
