@@ -46,6 +46,7 @@ Implementing a class using the **UnityEngine** interface/API, inherits from **Mo
 
 #### Option Pricing - Closed and Monte-Carlo using Python
 `
+
   def simulateGBMPricePath(volatility=0.3, growth_rate=0.05, deltat=0.5, numSimulations=10000, seedStart=1):
      def GBMSimulation(price):
       ## already defined
