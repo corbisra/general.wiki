@@ -46,52 +46,51 @@ Implementing a class using the **UnityEngine** interface/API, inherits from **Mo
 
 #### Option Pricing - Closed and Monte-Carlo using Python
 `
-
-def simulateGBMPricePath(volatility=0.3, growth_rate=0.05, deltat=0.5, numSimulations=10000, seedStart=1):
-  def GBMSimulation(price):
-    ## already defined
-    ##  volatility=0.3, growth_rate=0.05, deltat=0.5, numSimulations=10000, seedStart=1 
-    # Seed gives us a consistent set of simulated returns
-    mexp = np.vectorize(m.exp)
-  
-    np.random.seed(seedStart)
- 
-    # generate random variables with 0 mean and standard deviation of 1
-    z = np.random.normal(loc=0, scale=1, size=numSimulations)
-
-    ## Geometric Brownian Motion process 
-    # SpotPrice * exp( (mean-volatility^2/2)*t  + volatility * disturbance )
-    # calculate the above in steps
-    returns = (growth_rate-(volatility*volatility)/2)*deltat + volatility*z*m.sqrt(deltat)
-    result=mexp(returns)  
-    simulation=price*result
-    
-    return(simulation)
+  def simulateGBMPricePath(volatility=0.3, growth_rate=0.05, deltat=0.5, numSimulations=10000, seedStart=1):
+     def GBMSimulation(price):
+      ## already defined
+      ##  volatility=0.3, growth_rate=0.05, deltat=0.5, numSimulations=10000, seedStart=1 
+      # Seed gives us a consistent set of simulated returns
+      mexp = np.vectorize(m.exp)
    
-  return GBMSimulation
-
-def europeanSimulationPricer(simulation, strike, growth_rate=0.05, deltat=0.5):
-  discountFactor = m.exp( -growth_rate*deltat )
+      np.random.seed(seedStart)
+ 
+      # generate random variables with 0 mean and standard deviation of 1
+      z = np.random.normal(loc=0, scale=1, size=numSimulations)
   
-  ## Now take all samples and find the average value where the price meets our expected condition
-  callPrice = (simulation - strike) * discountFactor
-  putPrice  = (strike - simulation) * discountFactor
+      ## Geometric Brownian Motion process 
+      # SpotPrice * exp( (mean-volatility^2/2)*t  + volatility * disturbance )
+      # calculate the above in steps
+      returns = (growth_rate-(volatility*volatility)/2)*deltat + volatility*z*m.sqrt(deltat)
+      result=mexp(returns)  
+      simulation=price*result
+    
+      return(simulation)
+   
+     return GBMSimulation
 
-  callPrice[ np.where( callPrice <= 0) ] = 0
-  putPrice[ np.where( putPrice <= 0) ] = 0
+  def europeanSimulationPricer(simulation, strike, growth_rate=0.05, deltat=0.5):
+    discountFactor = m.exp( -growth_rate*deltat )
   
-  df=pd.DataFrame({'Call':[ callPrice.mean() ], 'Put':[ putPrice.mean() ] })
+    ## Now take all samples and find the average value where the price meets our expected condition
+    callPrice = (simulation - strike) * discountFactor
+    putPrice  = (strike - simulation) * discountFactor
+ 
+    callPrice[ np.where( callPrice <= 0) ] = 0
+    putPrice[ np.where( putPrice <= 0) ] = 0
+   
+    df=pd.DataFrame({'Call':[ callPrice.mean() ], 'Put':[ putPrice.mean() ] })
 
-  return(df)
+    return(df)
 
-# use encapsulated Geometric Price Path simulator
-pricePath=simulateGBMPricePath(volatility=volatility, growth_rate=growth_rate, deltat=deltat, numSimulations=simNum)
+  # use encapsulated Geometric Price Path simulator
+  pricePath=simulateGBMPricePath(volatility=volatility, growth_rate=growth_rate, deltat=deltat, numSimulations=simNum)
 
-# now run for a specific starting price
-simulatedPath=pricePath(spotPrice)
+  # now run for a specific starting price
+  simulatedPath=pricePath(spotPrice)
 
-# Extract option price from sample 
-europeanSimulationPricer(strike, growth_rate=0.05, deltat=0.5)
+  # Extract option price from sample 
+  europeanSimulationPricer(strike, growth_rate=0.05, deltat=0.5)
 
 `
 
