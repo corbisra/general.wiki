@@ -1,6 +1,6 @@
 # Object Oriented Programming 
 ## Scope
-A very quick guide to Object Oriented Programming with practical examples as to why it is still applicable in the modern fast paced environment 
+A very quick guide to the _10 golden rules_ Object Oriented Programming with practical examples as to why it is still applicable in the modern fast paced environment 
 ## What
 Its not the answer to everything but helps to understand from an abstract perspective the reasoning behind many programming languages; C#, C++, Java, Python
 ## Why
