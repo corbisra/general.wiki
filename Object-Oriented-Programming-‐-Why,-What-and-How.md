@@ -24,7 +24,7 @@ The 10 golden rules are split across;
 
 #####  Package Design
 * Reuse Release Equivalency Principle 
-  - “the granule of reuse is the granule of release.” Any piece of software intended for reuse should also be versioned, documented, and released as a coherent unit. Meaning, software should be tracked/versioned.
+  - “the granule of reuse is the granule of release.” Any piece of software intended for reuse should also be versioned, documented, and released as a coherent unit. _Meaning, software should be tracked/versioned._
 * Common Closure Principle 
   - classes/code which tend to change together, for the same reasons and at the same time, should be packaged together into a single component/library/module
 * Common Reuse Principle
