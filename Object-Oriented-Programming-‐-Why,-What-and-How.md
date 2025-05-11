@@ -10,6 +10,8 @@ It helps people working together in a team have a common structure to writing so
 The _10 golden rules_ of Object Oriented Programming are high level guiding principles. These rules are a guide on the core themes in OOP; **abstract** & **encapsulate**
 
 One of the advantages of abstract thinking allows software to be better decoupled. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
+
+The 10 golden rules are split across;
 #####  Class Design
 * Open/Close Principle 
   - open for **extension** closed for **modification**. In other words instead of constantly changing the code to cater for different behaviour or specific states. **Inherit** and then **extend** the code. (example is **Python Closures**)
