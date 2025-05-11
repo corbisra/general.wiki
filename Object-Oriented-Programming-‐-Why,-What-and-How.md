@@ -33,6 +33,9 @@ The 10 golden rules are split across;
 * Stable Abstractions Principle
 
 ## Practicality 
+Although Class design is core to OOP _not everything needs to be implemented as a class_ (python closure example below). This section simply gives a guide to the human imagination how code could be structured
+
+
 ### Class Design
 A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun so, **Verbs**. A class is then managing **state** of that **Noun** and the methods allow the control of the **Behavior** so, also changing the **state**.
 
