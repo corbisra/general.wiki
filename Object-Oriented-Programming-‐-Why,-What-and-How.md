@@ -23,8 +23,10 @@ The 10 golden rules are split across;
   - Split interfaces into more specific ones rather than one interface catering for everything
 
 #####  Package Design
-* Reuse Release Equivalency Principle
-* Common Closure Principle
+* Reuse Release Equivalency Principle 
+ - “the granule of reuse is the granule of release.” Any piece of software intended for reuse should also be versioned, documented, and released as a coherent unit.
+* Common Closure Principle 
+ - classes/code which tend to change together, for the same reasons and at the same time, should be packaged together into a single component/library/module
 * Common Reuse Principle
 
 #####  Package Cohesion
