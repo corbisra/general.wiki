@@ -42,7 +42,7 @@ This concept above can be extended to think that a class has **state** that is *
 Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. The methods **getCashFlows**, **getPrice**, **getFixedLegs** or **getfloatingLegs**. The methods can actually hook into another class that does the actual calculation, fixed & floating legs are actually generic to many instruments. So, even without classes using the **Open/Closed** principle with **Python Closure** that can be achieved, more on that later.
 
 ##### Unity Game Engine
-Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie**. The **Zombie** class can have methods or behaviour **Walk**, **Kill** and private **state** boolean variable **isAlive**
+Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie** (Noun). The **Zombie** class can has the actions (Verbs) **Walk**, **Kill** and private **state** boolean variable **isAlive**, (Behavior).
 
 #### European Option using Python
 `
