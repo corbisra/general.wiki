@@ -7,7 +7,7 @@ Its not the answer to everything but helps to understand from an abstract perspe
 It helps people working together in a team have a common structure to writing software. Modern languages like Python/Javascript etc are good at allowing teams to produce alot in the modern world but with hindsight the software can be better organised. Allowing seamless handover for companies with high staff turnover.
 
 ## Principles
-The _10 golden rules_ of Object Oriented Programming are high level guiding principles. 
+The _10 golden rules_ of Object Oriented Programming are high level guiding principles. These rules are a guide on the core themes in OOP; **abstract** $ **encapsulate**
 
 One of the advantages of abstract thinking allows software to be better decoupled. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
 #####  Class Design
