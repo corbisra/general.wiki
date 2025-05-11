@@ -101,3 +101,6 @@ Closed form for option price is based on Black-Scholes and Monte-Carlo price pat
 
 ```
 
+#### Package design
+
+#### Package Cohesion
