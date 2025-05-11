@@ -28,6 +28,8 @@ The 10 golden rules are split across;
 * Common Closure Principle 
   - classes/code which tend to change together, for the same reasons and at the same time, should be packaged together into a single component/library/module
 * Common Reuse Principle
+  - classes and modules that are typically reused together belong together. Minimising dependencies across modules/packages. So, releasing one change does not mean updating multiple modules/libraries.
+
 
 #####  Package Cohesion
 * Acyclic Dependancies Principle
