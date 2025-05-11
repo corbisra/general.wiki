@@ -44,9 +44,8 @@ Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. 
 ##### Unity Game Engine
 Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie** (Noun). The **Zombie** class can has the actions (Verbs) **Walk**, **Kill** and private **state** boolean variable **isAlive**, (Behavior).
 
-#### Option Pricing - Closed and Monte-Carlo using Python
+#### Option Pricing - Closed and Monte-Carlo using Python Closure
 ```
-
   def simulateGBMPricePath(volatility=0.3, growth_rate=0.05, deltat=0.5, numSimulations=10000, seedStart=1):
      def GBMSimulation(price):
       ## already defined
@@ -84,7 +83,7 @@ Implementing a class using the **UnityEngine** interface/API, inherits from **Mo
 
     return(df)
 
-  # use encapsulated Geometric Price Path simulator
+  # use encapsulated Geometric Price Path simulator initial price path
   pricePath=simulateGBMPricePath(volatility=volatility, growth_rate=growth_rate, deltat=deltat, numSimulations=simNum)
 
   # now run for a specific starting price
