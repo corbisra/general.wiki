@@ -52,6 +52,8 @@ Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. 
 Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie** (Noun). The **Zombie** class can has the actions (Verbs) **Walk**, **Kill** and private **state** boolean variable **isAlive**, (Behavior).
 
 #### Option Pricing - Closed and Monte-Carlo using Python Closure
+`Not everything OO is with classes`
+
 Closed form for option price is based on Black-Scholes and Monte-Carlo price path is based upon GBM process;
 
 * SpotPrice * exp( (mean-volatility^2/2)*t  + volatility * disturbance )
