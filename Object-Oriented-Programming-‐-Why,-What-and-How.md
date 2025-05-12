@@ -109,6 +109,11 @@ Closed form for option price is based on Black-Scholes and Monte-Carlo price pat
 
 #### Package design
 
+These rules probably do not need much of a. Example.e.g. issue tracking, release summary, versioning, documentation so much out there.
+
+Structuring code & minimisng dependancies .e.g. Is loading or using some tiny feature from a large framework really necessary?
+Key point is it's required to fulfill `OOP because OO is designed for re-use`
+
 #### Package Cohesion
 ```
 class StochasticPricer{
