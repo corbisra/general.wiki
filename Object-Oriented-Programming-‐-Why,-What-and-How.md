@@ -103,7 +103,7 @@ Closed form for option price is based on Black-Scholes and Monte-Carlo price pat
   simulatedPath=pricePath(spotPrice)
 
   # Extract option price from sample 
-  europeanSimulationPricer(strike, growth_rate=0.05, deltat=0.5)
+  europeanSimulationPricer(simulatedPath, strike, growth_rate=0.05, deltat=0.5)
 
 ```
 
