@@ -16,28 +16,28 @@ One of the advantages of abstract thinking allows software to be better decouple
 
 The 10 golden rules are split across;
 #####  Class Design
-* Open/Close Principle 
+* `1. Open/Close Principle`
   - open for **extension** closed for **modification**. In other words instead of constantly changing the code to cater for different behaviour or specific states. **Inherit** and then **extend** the code. (example is **Python Closures**)
-* Liskov Substition Principle 
+* `2. Liskov Substition Principle`
   - a subclass should be substitutable for its parent. So, when **extending** do not introduce **behaviour** or **state** that contradicts the parent class
-* Dependency Inversion 
+* `3. Dependency Inversion`
   - Use interfaces or abstract classes as intermediary between modules/libraries
-* Interface Segregation 
+* `Interface Segregation`
   - Split interfaces into more specific ones rather than one interface catering for everything
 
 #####  Package Design
-* Reuse Release Equivalency Principle 
+* `4. Reuse Release Equivalency Principle`
   - “the granule of reuse is the granule of release.” Any piece of software intended for reuse should also be versioned, documented, and released as a coherent unit. _Meaning, software should be tracked/versioned._
-* Common Closure Principle 
+* `5. Common Closure Principle`
   - classes/code which tend to change together, for the same reasons and at the same time, should be packaged together into a single component/library/module
-* Common Reuse Principle
+* `6. Common Reuse Principle`
   - classes and modules that are typically reused together belong together. Minimising dependencies across modules/packages. So, releasing one change does not mean updating multiple modules/libraries.
 
 
 #####  Package Cohesion
-* Acyclic Dependancies Principle
-* Stable Dependancies Principle
-* Stable Abstractions Principle
+* `7. Acyclic Dependancies Principle`
+* `8. Stable Dependancies Principle`
+* `9. Stable Abstractions Principle`
 
 ## Practicality 
 Although Class design is core to OOP `not everything needs to be implemented as a class` (python closure example below). This section simply gives a guide to the human imagination how code could be structured
