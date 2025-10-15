@@ -40,7 +40,7 @@ The 10 golden rules are split across;
 * `9. Stable Abstractions Principle`
 
 ## Practicality 
-Although Class design is core to OOP `not everything needs to be implemented as a class` (python closure example below). This section simply gives a guide to the human imagination how code could be structured
+Although Class design is core to OOP `not everything needs to be implemented as a class` (python closure example below). This section simply gives a guide to the human imagination as to, how code could be structured
 
 
 ### Class Design
