@@ -2,14 +2,12 @@
 ## Scope
 A very quick guide to the _10 golden rules_ Object Oriented Programming with practical examples as to why it is still applicable in the modern fast paced environment 
 
-***
+**What**
+`-- Its not the answer to everything but helps to understand from an abstract perspective the reasoning behind many programming languages; C#, C++, Java, Python`
 
-### What
-Its not the answer to everything but helps to understand from an abstract perspective the reasoning behind many programming languages; C#, C++, Java, Python
+**Why**
+`-- It helps people working together in a team have a common structure to writing software. Modern languages like Python/Javascript etc are good at allowing teams to produce alot in the modern world but with hindsight the software can be better organised. Allowing seamless handover for companies with high staff turnover.`
 
-### Why
-It helps people working together in a team have a common structure to writing software. Modern languages like Python/Javascript etc are good at allowing teams to produce alot in the modern world but with hindsight the software can be better organised. Allowing seamless handover for companies with high staff turnover.
-***
 
 ## Principles
 The _10 golden rules_ of Object Oriented Programming are high level guiding principles. These rules are a guide on the core themes in OOP; **abstract** & **encapsulate**
@@ -56,7 +54,7 @@ Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. 
 ##### Unity Game Engine
 Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie** (Noun). The **Zombie** class can has the actions (Verbs) **Walk**, **Kill** and private **state** boolean variable **isAlive**, (Behavior).
 
-#### Option Pricing - Closed and Monte-Carlo using Python Closure
+#### Option Pricing - using Python Closure
 `Not everything OO is with classes`
 
 Closed form for option price is based on Black-Scholes and Monte-Carlo price path is based upon GBM process;
