@@ -15,7 +15,7 @@ The _10 golden rules_ of Object Oriented Programming are high level guiding prin
 One of the advantages of abstract thinking allows software to be better decoupled. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
 
 The 10 golden rules are split across;
-#####  Class Design
+#####  `Class Design`
 * `1. Open/Close Principle`
   - open for **extension** closed for **modification**. In other words instead of constantly changing the code to cater for different behaviour or specific states. **Inherit** and then **extend** the code. (example is **Python Closures**)
 * `2. Liskov Substition Principle`
@@ -25,7 +25,7 @@ The 10 golden rules are split across;
 * `Interface Segregation`
   - Split interfaces into more specific ones rather than one interface catering for everything
 
-#####  Package Design
+#####  `Package Design`
 * `4. Reuse Release Equivalency Principle`
   - “the granule of reuse is the granule of release.” Any piece of software intended for reuse should also be versioned, documented, and released as a coherent unit. _Meaning, software should be tracked/versioned._
 * `5. Common Closure Principle`
@@ -34,7 +34,7 @@ The 10 golden rules are split across;
   - classes and modules that are typically reused together belong together. Minimising dependencies across modules/packages. So, releasing one change does not mean updating multiple modules/libraries.
 
 
-#####  Package Cohesion
+#####  `Package Cohesion`
 * `7. Acyclic Dependancies Principle`
 * `8. Stable Dependancies Principle`
 * `9. Stable Abstractions Principle`
