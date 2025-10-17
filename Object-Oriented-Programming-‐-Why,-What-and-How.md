@@ -46,6 +46,38 @@ Although Class design is core to OOP `not everything needs to be implemented as 
 ### Class Design
 A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun so, **Verbs**. A class is then managing **state** of that **Noun** and the methods allow the control of the **Behavior** so, also changing the **state**.
 
+#### Class example
+First a db query via a set of functions
+
+```
+def createConnection(...):
+ ..
+ ..
+ return conn
+
+def runQuery(query, conn=null):
+ ..
+ if conn is null:
+   conn = createConnection(...) # maybe some global parameters username/password from a file?
+ ..
+ resultDf = sqlAPI(conn, query)
+
+ return resultDf
+
+```
+
+Now a DB query via a class
+
+```
+class DBQuery:
+  def __init__():
+
+  def createConnection(...)
+
+  def runQuery(query, conn=null):
+
+```
+
 This concept above can be extended to think that a class has **state** that is **private** and that state is managed via the actions/methods on that class. This way a class **encapsulates** both **state** & **behavior**.
 #### Examples 
 ##### Finance
