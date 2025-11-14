@@ -27,7 +27,7 @@ The 10 golden rules are split across;
 * `Interface Segregation`
   - Split interfaces into more specific ones rather than one interface catering for everything
 
-#####  `Package Design`
+#####  `Package Design - `
 * `4. Reuse Release Equivalency Principle`
   - “the granule of reuse is the granule of release.” Any piece of software intended for reuse should also be versioned, documented, and released as a coherent unit. _Meaning, software should be tracked/versioned._
 * `5. Common Closure Principle`
