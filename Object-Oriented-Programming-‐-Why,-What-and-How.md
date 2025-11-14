@@ -14,7 +14,7 @@ A very quick guide to the _10 golden rules_ Object Oriented Programming with pra
 ## Principles
 The _10 golden rules_ of Object Oriented Programming are high level guiding principles. These rules are a guide on the core themes in OOP; **abstract** & **encapsulate**
 
-One of the advantages of abstract thinking allows software to be better decoupled. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
+One of the advantages of abstract thinking allows software to be better decoupled. _Typically_ decoupled software is better organized. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
 
 The 10 golden rules are split across;
 #####  `Class Design`
