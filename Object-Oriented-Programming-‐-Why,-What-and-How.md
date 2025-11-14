@@ -46,7 +46,7 @@ Although Class design is core to OOP `not everything needs to be implemented as 
 
 
 ### Class Design
-A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun so, **Verbs**. A class is then managing **state** of that **Noun** and the methods allow the control of the **Behavior** so, also changing the **state**.
+A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun, these actions are actually **Verbs**. A class is then managing **state** of that **Noun** via the methods/actions/verbs. This in turn controls the **Behavior** so, also changing the **state**.
 
 #### Class example
 First a db query via a set of functions
