@@ -9,7 +9,7 @@ A very quick guide to the _10 golden rules_ Object Oriented Programming with pra
 `-- It helps people working together in a team have a common structure to writing software. Modern languages like Python/Javascript etc are good at allowing teams to produce alot in the modern world but with hindsight the software can be better organised. Allowing seamless handover and or maintenance.`
 
 **How**
-'-- this article will explain how --'
+`-- this article will explain how`
 
 ## Principles
 The _10 golden rules_ of Object Oriented Programming are high level guiding principles. These rules are a guide on the core themes in OOP; **abstract** & **encapsulate**
