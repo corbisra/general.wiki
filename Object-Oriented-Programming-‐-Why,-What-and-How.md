@@ -49,7 +49,7 @@ Although Class design is core to OOP `not everything needs to be implemented as 
 A class name is typically a **Noun**. The methods on the class are typically the actions for that Noun, these actions are actually **Verbs**. A class is then managing **state** of that **Noun** via the methods/actions/verbs. This in turn controls the **Behavior** so, also changing the **state**.
 
 #### Class example
-First a db query via a set of functions
+First a db query via a set of functions. Functional programming to managing state & behavior 
 
 ```
 def createConnection(...):
@@ -68,7 +68,7 @@ def runQuery(query, conn=null):
 
 ```
 
-Now a DB query via a class
+Now a DB query via a class. Class managing state & behavior 
 
 ```
 class DBQuery:
