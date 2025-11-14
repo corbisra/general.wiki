@@ -36,7 +36,7 @@ The 10 golden rules are split across;
   - classes and modules that are typically reused together belong together. Minimising dependencies across modules/packages. So, releasing one change does not mean updating multiple modules/libraries.
 
 
-#####  `Package Cohesion`
+#####  `Package Cohesion - architecture/interactions`
 * `7. Acyclic Dependancies Principle`
 * `8. Stable Dependancies Principle`
 * `9. Stable Abstractions Principle`
