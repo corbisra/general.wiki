@@ -83,7 +83,7 @@ class DBQuery:
 This concept above can be extended to think that a class has **state** that is **private** and that state is managed via the actions/methods on that class. This way a class **encapsulates** both **state** & **behavior**.
 #### Examples 
 ##### Finance
-Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap**. The methods **getCashFlows**, **getPrice**, **getFixedLegs** or **getfloatingLegs**. The methods can actually hook into another class that does the actual calculation, fixed & floating legs are actually generic to many instruments. So, even without classes using the **Open/Closed** principle with **Python Closure** that can be achieved, more on that later.
+Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap** (see QuantLib good example of structure for reusability maybe not efficient but one can get up to speed very fast). The methods **getCashFlows**, **getPrice**, **getFixedLegs** or **getfloatingLegs**. The methods can actually hook into another class that does the actual calculation, fixed & floating legs are actually generic to many instruments. So, even without classes using the **Open/Closed** principle with **Python Closure** that can be achieved, more on that later.
 
 ##### Unity Game Engine
 Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie** (Noun). The **Zombie** class can has the actions (Verbs) **Walk**, **Kill** and private **state** boolean variable **isAlive**, (Behavior).
