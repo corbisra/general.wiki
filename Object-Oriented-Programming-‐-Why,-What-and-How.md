@@ -14,7 +14,7 @@ A very quick guide to the _10 golden rules_ Object Oriented Programming with pra
 ## Principles
 The _10 golden rules_ of Object Oriented Programming are high level guiding principles. These rules are a guide on the core themes in OOP; **abstract** & **encapsulate**
 
-One of the advantages of abstract thinking allows software to be better decoupled. _Typically_ decoupled software is better **_organized_**. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
+One of the advantages of abstract thinking allows software to be better **decoupled**. _Typically_ decoupled software is better **organized**. This allows for easier maintenance and others to find the parts of code that need changing, (well when done with some level of pragmatism)
 
 The 10 golden rules assist in organizing software and are split across;
 #####  `Class Design - managing state & behavior`
@@ -83,7 +83,7 @@ class DBQuery:
 This concept above can be extended to think that a class has **state** that is **private** and that state is managed via the actions/methods on that class. This way a class **encapsulates** both **state** & **behavior**.
 #### Examples 
 ##### Finance
-Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap** (see QuantLib good example of structure for reusability maybe not efficient but one can get up to speed very fast). The methods **getCashFlows**, **getPrice**, **getFixedLegs** or **getfloatingLegs**. The methods can actually hook into another class that does the actual calculation, fixed & floating legs are actually generic to many instruments. So, even without classes using the **Open/Closed** principle with **Python Closure** that can be achieved, more on that later.
+Mathematical model of a **Derivative**: class **Swap** or **InterestRateSwap** (see **QuantLib** good example of structure for reusability maybe not efficient but one can get up to speed very fast). The methods **getCashFlows**, **getPrice**, **getFixedLegs** or **getfloatingLegs**. The methods can actually hook into another class that does the actual calculation, fixed & floating legs are actually generic to many instruments. So, even without classes using the **Open/Closed** principle with **Python Closure** that can be achieved, more on that later.
 
 ##### Unity Game Engine
 Implementing a class using the **UnityEngine** interface/API, inherits from **MonoBehaviour** and implements a character class **Zombie** (Noun). The **Zombie** class can has the actions (Verbs) **Walk**, **Kill** and private **state** boolean variable **isAlive**, (Behavior).
