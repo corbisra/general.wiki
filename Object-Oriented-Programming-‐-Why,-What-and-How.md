@@ -25,7 +25,7 @@ The 10 golden rules assist in organizing software and are split across;
 * `3. Dependency Inversion`
   - Use interfaces or abstract classes as intermediary between modules/libraries
 * `Interface Segregation`
-  - Split interfaces into more specific ones rather than one interface catering for everything
+  - Split interfaces into more specific ones rather than one interface catering for everything. Also, I stead of having one class that does everything, **split** the class into **multiple classes segregating** the specific state and behavior.
 
 #####  `Package Design - organisation and overview of classes`
 * `4. Reuse Release Equivalency Principle`
