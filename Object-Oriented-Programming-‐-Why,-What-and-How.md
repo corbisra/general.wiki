@@ -73,12 +73,13 @@ Now a DB query via a class. Class managing state & behavior
 ```
 class DBQuery:
   def __init__():
+   self.__createConnection(..)
+
+  def __createConnection(...)
     self.__dbConn=createConnection(...)
 
-  def createConnection(...)
-    sqlApi(self.__dbConn,..)
-
   def runQuery(query, conn=null):
+    sqlApi(self.__dbConn,..)
 
 ```
 
