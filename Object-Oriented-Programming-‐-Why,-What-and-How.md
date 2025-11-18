@@ -64,6 +64,8 @@ def runQuery(query, conn=null):
  ..
  resultDf = sqlAPI(conn, query)
 
+ closeConnection(conn)
+
  return resultDf
 
 ```
@@ -72,15 +74,21 @@ Now a DB query via a class. Class managing state & behavior
 
 ```
 class DBQuery:
-  def __init__():
+  def __del__(self):
+    closeConnection(self.__dbConn)
+
+  def __init__(self):
    self.__createConnection(..)
 
   def __createConnection(...)
     self.__dbConn=createConnection(...)
 
-  def runQuery(query, conn=null):
+  def runQuery(query):
     sqlApi(self.__dbConn,..)
 
+db=DBQuery(...) #db automatically initialised
+db.runQuery(query)
+# db connection automatically closed no code required 
 ```
 
 This concept above can be extended to think that a class has **state** that is **private** and that state is managed via the actions/methods on that class. This way a class **encapsulates** both **state** & **behavior**.
